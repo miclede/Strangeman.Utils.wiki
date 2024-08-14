@@ -2,6 +2,16 @@
 
 The `MinMaxSliderAttribute` defines a slider range for float fields in Unity's inspector, allowing you to set a minimum and maximum value for a slider in the editor.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils.Attributes
+{
+    [System.AttributeUsage(System.AttributeTargets.Field, AllowMultiple = false)]
+    public class MinMaxSliderAttribute : PropertyAttribute
+    { ... }
+}
+```
+
 ## Functionality
 
 ### MinMaxSliderAttribute
