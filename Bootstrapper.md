@@ -2,6 +2,16 @@
 
 The `Bootstrapper<T>` class is an abstract base class designed to manage the initialization (or "bootstrapping") of a specific type of `Component` in Unity. It ensures that the bootstrapping process is executed exactly once, even in concurrent scenarios. The class uses thread-safe mechanisms to achieve this, including locking and exception handling.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils
+{
+    [DisallowMultipleComponent]
+    public abstract class Bootstrapper<T> : MonoBehaviour, IInitializable where T : Component
+    { ... }
+}
+```
+
 ## Functionality
 
 ### Component
