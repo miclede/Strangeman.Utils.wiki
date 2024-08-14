@@ -13,7 +13,7 @@ namespace Strangeman.Utils.Visitor
 }
 ```
 
-## Fields
+## Methods
 
 ### `void Visit<T>(T visitable) where T : IVisitable`
 Visits an object of type `T` that implements `IVisitable`.
