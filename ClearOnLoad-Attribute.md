@@ -1,8 +1,15 @@
 # ClearOnLoadAttribute
-
-## Overview
-
 The `ClearOnLoadAttribute` is used to mark static fields that should be automatically cleared to their default values during subsystem registration in Unity. This attribute is leveraged by the `StaticFieldClearer` class, which ensures that fields marked with `ClearOnLoadAttribute` are reset when the subsystem is initialized.
+
+## Class Definition
+```csharp
+namespace Strangeman.Utils.Attributes
+{
+    [AttributeUsage(AttributeTargets.Field)]
+    public class ClearOnLoadAttribute : Attribute
+    { ... }
+}
+```
 
 ## Properties
 
