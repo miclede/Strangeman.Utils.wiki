@@ -23,7 +23,7 @@ namespace Strangeman.Utils.Extensions
   - `ArgumentException` - Thrown if the `MemberInfo` type is unsupported.
 - **Usage Note:** Use this method to obtain the type information of a member from its `MemberInfo`. It supports fields, properties, methods, and events.
 
-## Usage Example
+## Usage
 
 ```csharp
 using System;
