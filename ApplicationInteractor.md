@@ -24,7 +24,7 @@ The `ApplicationInteractor` class manages application lifecycle events, specific
   - Throws a `NullReferenceException` if the asset is not found in the Resources folder.
 - **Constant:** `k_applicationInteractionConfigName` - The name of the asset in the Resources folder.
 
-## Usage
+## Usage Example
 
 To use the `ApplicationInteractor` functionality:
 1. Call `StartApplicationQuit` to begin the application quit process and trigger the event.
