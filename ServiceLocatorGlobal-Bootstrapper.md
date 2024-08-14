@@ -2,6 +2,18 @@
 
 The `ServiceLocatorGlobalBootstrapper` class is responsible for configuring the global `ServiceLocator` in the scene. It ensures that the `ServiceLocator` is properly set up and optionally prevents it from being destroyed on scene load.
 
+## Class Definition
+
+```csharp
+namespace Strangeman.Utils.Service
+{
+    [AddComponentMenu("ServiceLocator/Service Locator Global")]
+    [RequireComponent(typeof(ServiceLocator))]
+    public class ServiceLocatorGlobalBootstrapper : Bootstrapper<ServiceLocator>
+    { ... }
+}
+```
+
 ## Functionality
 
 ### Fields
@@ -27,6 +39,6 @@ The `ServiceLocatorGlobalBootstrapper` class is used to ensure that a `ServiceLo
 
 ## See Also
 
-- [ServiceLocator](https://docs.example.com/ServiceLocator) - Overview of the `ServiceLocator` class.
-- [Bootstrapper<T>](https://docs.example.com/Bootstrapper) - Base class for bootstrapping components.
+- [ServiceLocator](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator - Overview of the `ServiceLocator` class.
+- [Bootstrapper<T>](https://github.com/miclede/Strangeman.Utils/wiki/Bootstrapper) - Base class for bootstrapping components.
 
