@@ -83,7 +83,7 @@ In this example, MyObjectBuilder extends Builder<MyObject> to provide the implem
 
 ## See Also
 
-- [IBuild Interface](https://github.com/miclede/Strangeman.Utils/wiki/IBuild)
+- [IBuild Interface](https://github.com/miclede/Strangeman.Utils/wiki/IBuild) - IBuild in Utils
 - [Builder Pattern](https://en.wikipedia.org/wiki/Builder_pattern) - Overview of the Builder design pattern.
 - [Reflection in C#](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/reflection/) - Explanation of reflection in C#.
 
