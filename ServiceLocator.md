@@ -105,4 +105,4 @@ The `ServiceLocator` class is used to manage service instances within a Unity pr
 ## See Also
 
 - [ServiceManager](https://github.com/miclede/Strangeman.Utils/wiki/ServiceManager) - Overview of the `ServiceManager` class.
-- [GlobalMonoService<T>](/GlobalMonoService) - Base class for MonoBehaviour-based global services.
+- [GlobalMonoService<T>](https://github.com/miclede/Strangeman.Utils/wiki/GlobalMonoService) - Base class for MonoBehaviour-based global services.
