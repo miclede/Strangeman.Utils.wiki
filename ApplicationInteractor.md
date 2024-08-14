@@ -1,6 +1,6 @@
 # ApplicationInteractor
 
-The `ApplicationInteractor` class manages application lifecycle events, specifically handling the application quit event. It provides methods to initiate the application quit process and triggers associated events.
+The `ApplicationInteractor` class manages application lifecycle events, specifically handling the application quit event. It provides methods to initiate the application quit process and triggers associated events. This will be expanded upon with more Application wrapping in the future.
 
 ## Functionality
 
