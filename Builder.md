@@ -2,6 +2,15 @@
 
 The `Builder<B>` abstract class provides a foundation for creating instances of type `B`. It includes mechanisms to register and retrieve member values, manage member information caching, and handles member information efficiently through reflection.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils.Builder
+{
+    public abstract class Builder<B> : IBuild<B>
+    { ... }
+}
+```
+
 ## Functionality
 
 ### With<T>
