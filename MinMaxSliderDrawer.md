@@ -1,31 +1,25 @@
-## MinMaxSliderDrawer Class
+# MinMaxSliderDrawer
 
-The `MinMaxSliderDrawer` class is a custom property drawer for `MinMaxSliderAttribute`. It provides a specialized Inspector UI that includes a slider with fields for minimum and maximum values, enhancing the user experience in Unity's Inspector.
+The `MinMaxSliderDrawer` is a custom property drawer for the `MinMaxSliderAttribute`, which provides a slider with min and max value fields in the Unity Inspector. This allows for a visual representation and easy adjustment of a range of float values.
 
-## Class Definition
+## Functionality
 
-```csharp
+### OnGUI
 
-namespace Strangeman.Editor
-{
-    [CustomPropertyDrawer(typeof(MinMaxSliderAttribute))]
-    public class MinMaxSliderDrawer : PropertyDrawer
-    { ... }
-}
-```
+- **Description:** Draws the min-max slider and associated fields in the Inspector.
+- **Parameters:**
+  - `position` (Rect): The position and size of the property field in the Inspector.
+  - `property` (SerializedProperty): The serialized property to draw.
+  - `label` (GUIContent): The label to display next to the property field.
+- **Behavior:** 
+  - Verifies that the property is of the correct type (`MinMaxSliderValue`).
+  - Retrieves and draws the min and max value fields with a slider.
+  - Clamps values to ensure `minValue` is not greater than `maxValue` and both are within the specified range.
+  - Updates the serialized properties with the new values.
 
-### Properties and Methods
+## Usage
 
-- **Constants**
-  - `LabelWidth`: Width of the min and max value labels in the Inspector.
-  - `FieldSpacing`: Spacing between the slider and the labels.
-
-- **Methods**
-  - `OnGUI(Rect position, SerializedProperty property, GUIContent label)`: Renders the min-max slider and associated fields in the Inspector. This method ensures that the property being drawn is of the correct type (`MinMaxSliderValue`) and updates the min and max values accordingly.
-
-### Usage
-
-To utilize the `MinMaxSliderDrawer`, apply the `MinMaxSliderAttribute` to a field of type `MinMaxSliderValue` in your MonoBehaviour or ScriptableObject. The custom property drawer will automatically handle the rendering of the slider and value fields in the Unity Inspector.
+To use the `MinMaxSliderDrawer`, apply the `MinMaxSliderAttribute` to a field of type `MinMaxSliderValue`. The custom drawer will render a slider in the Unity Inspector with fields for both the minimum and maximum values, allowing for intuitive range adjustments.
 
 ```csharp
 using UnityEngine;
@@ -38,7 +32,14 @@ public class ExampleComponent : MonoBehaviour
 }
 ```
 
+## Additional Information
 
-### Additional Information
+- **Label Width:** Defines the width of the min and max value labels.
+- **Field Spacing:** Specifies the spacing between the slider and the labels.
+- **Validation:** Ensures that the field type matches `MinMaxSliderValue` and provides error handling if properties are not found.
 
-For further details on creating and using custom property drawers in Unity, refer to the [Unity Property Drawer Documentation](https://docs.unity3d.com/Manual/editor-PropertyDrawers.html).
+## See Also
+
+- [MinMaxSliderAttribute Documentation](https://github.com/miclede/Strangeman.Utils/wiki/MinMaxSliderAttribute)
+- [Unity PropertyDrawer Documentation](https://docs.unity3d.com/Manual/script-PropertyDrawer.html)
+- [SerializedProperty Documentation](https://docs.unity3d.com/ScriptReference/SerializedProperty.html)
