@@ -77,7 +77,7 @@ namespace Strangeman.Utils.Extensions
 - **Returns:** `bool` - True if the component exists on the GameObject or its parents; otherwise, false.
 - **Usage Note:** Use this method to determine if a component is present on a GameObject or anywhere in its parent hierarchy.
 
-## Usage Example
+## Usage
 
 ```csharp
 using UnityEngine;
