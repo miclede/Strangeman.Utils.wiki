@@ -2,6 +2,16 @@
 
 The `MinMaxSliderPropertyDrawer` is a custom property drawer for the `MinMaxSliderAttribute`, which provides a slider with min and max value fields in the Unity Inspector. This allows for a visual representation and easy adjustment of a range of float values.
 
+## Class Definition
+```csharp
+namespace Strangeman.Editor
+{
+    [CustomPropertyDrawer(typeof(MinMaxSliderAttribute))]
+    public class MinMaxSliderPropertyDrawer : PropertyDrawer
+    { ... }
+}
+```
+
 ## Functionality
 
 ### OnGUI
