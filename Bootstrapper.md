@@ -60,6 +60,6 @@ In this example, MyComponentBootstrapper derives from Bootstrapper<MyComponent> 
 
 ## See Also
 
-- [IInitializable Documentation](#)  <!-- Link to the IInitializable documentation if available -->
+- [IInitializable Documentation](https://github.com/miclede/Strangeman.Utils/wiki/IInitializable)
 - [MonoBehaviour Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
 - [Thread Safety in C#](https://docs.microsoft.com/en-us/dotnet/standard/threading/thread-safety)
