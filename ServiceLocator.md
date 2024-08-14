@@ -2,6 +2,16 @@
 
 The `ServiceLocator` class is a MonoBehaviour-based service locator that provides a mechanism to register, retrieve, and manage services. It supports global and local configurations and ensures the global instance persists across scene loads if configured.
 
+## Class Definition
+
+```csharp
+namespace Strangeman.Utils.Service
+{
+    public class ServiceLocator : MonoBehaviour
+    { ... }
+}
+```
+
 ## Enum
 
 ### LocatorConfiguration
@@ -94,5 +104,5 @@ The `ServiceLocator` class is used to manage service instances within a Unity pr
 
 ## See Also
 
-- [ServiceManager](https://docs.example.com/ServiceManager) - Overview of the `ServiceManager` class.
-- [GlobalMonoService<T>](https://docs.example.com/GlobalMonoService) - Base class for MonoBehaviour-based global services.
+- [ServiceManager](https://github.com/miclede/Strangeman.Utils/wiki/ServiceManager) - Overview of the `ServiceManager` class.
+- [GlobalMonoService<T>](/GlobalMonoService) - Base class for MonoBehaviour-based global services.
