@@ -1,7 +1,5 @@
 # StaticFieldClearer
 
-## Overview
-
 The `StaticFieldClearer` class is designed to automatically clear static fields marked with the `ClearOnLoadAttribute` during subsystem registration in Unity. This class ensures that specified static fields are reset to their default values when the subsystem is initialized, which is useful for maintaining clean state management in your Unity projects.
 
 ## Class Definition
