@@ -41,7 +41,8 @@ Gets the default value for a given type.
 ### Returns
 
   * object: The default value of the specified type. Returns null for reference types and uses Activator.CreateInstance for value types.
-## Usage Example
+
+## Usage
 ```csharp
 using Strangeman.Utils.Attributes;
 
