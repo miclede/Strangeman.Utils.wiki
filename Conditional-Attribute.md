@@ -2,6 +2,16 @@
 
 The `ConditionalAttribute` is used to conditionally show or hide fields in the Unity Inspector based on a boolean condition. This attribute allows developers to manage the visibility of fields dynamically based on specific conditions.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils.Attributes
+{
+    [AttributeUsage(AttributeTargets.Field)]
+    public class ConditionalAttribute : PropertyAttribute
+    { ... }
+}
+```
+
 ## Functionality
 
 ### Fields
