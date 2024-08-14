@@ -13,7 +13,7 @@ The BiDictionary<TKey, TValue> class is a specialized dictionary that allows you
   * Mapping Identifiers: Useful in scenarios where you need to convert between two types of identifiers, such as between an ID and a name.
   * Reverse Lookup: Quickly find a key given a value, which is not possible with a standard dictionary.
 
-## Usage
+## Usage Example
 
 This class is useful when you need a bidirectional mapping between keys and values, such as in scenarios where both elements of a pair must be unique. The example below demonstrates how to use the `BiDictionary<TKey, TValue>`.
 ```csharp
