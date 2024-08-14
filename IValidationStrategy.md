@@ -20,7 +20,7 @@ Validates the source object against the provided rules.
   - `rules` (R): The rules to apply for validation.
 - **Returns:** `bool` - Returns `true` if the source object meets the validation rules; otherwise, `false`.
 
-## Example Usage
+## Usage
 
 To use the `IValidationStrategy` interface, you would implement it in a class where you define the specific validation logic. This implementation would take a source object and a set of rules, and determine whether the source object satisfies those rules.
 
