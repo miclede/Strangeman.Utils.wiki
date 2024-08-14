@@ -29,7 +29,7 @@ Accepts a visitor and allows it to visit the object.
 - **Parameters:**
   - `visitor` (IVisitor): The visitor that will visit this object.
 
-## Example Usage
+## Usage Example
 
 To use these interfaces, implement `IVisitable` in your class to define how the object accepts visitors. Implement `IVisitor` in a class to define what happens when the visitor visits an object.
 
