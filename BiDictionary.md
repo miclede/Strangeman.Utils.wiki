@@ -1,6 +1,15 @@
 # BiDictionary<TKey, TValue>
 The BiDictionary<TKey, TValue> class is a specialized dictionary that allows you to map keys to values and also values to keys, essentially allowing for two-way lookup. This means you can quickly find the corresponding value for a given key, or find the corresponding key for a given value. Both keys and values are unique, so each key maps to one value and vice versa.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils
+{
+    public class BiDictionary<TKey, TValue> : IEnumerable<KeyValuePair<TKey, TValue>>
+    { ... }
+}
+```
+
 ## Key Features
 
   * Bidirectional Lookup: You can search for a value using a key or search for a key using a value.
