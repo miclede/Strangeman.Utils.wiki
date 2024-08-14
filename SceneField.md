@@ -17,7 +17,7 @@ The SceneField class simplifies referencing and managing scene objects directly 
   
   Allows implicit conversion of a `SceneField` instance to its scene name as a string.
 
-## Usage Example
+## Usage
 
 Here's how to use the `SceneField` attribute in your script:
 
