@@ -46,8 +46,13 @@ public class Example : MonoBehaviour
 ```
 
 ## Additional Information
-* This class has a property drawer class: [SceneFieldPropertyDrawer](https://github.com/miclede/Strangeman.Utils/wiki/SceneFieldPropertyDrawer).
 * SceneField is particularly useful for editors and tools where scene management is frequent and direct scene object manipulation is necessary.
 * SceneField improves code maintainability by avoiding magic strings for scene names and directly linking scene objects in the Inspector.
 
 For further details on Unity's serialization and the Object class, refer to the [Unity Scripting API documentation](https://docs.unity3d.com/ScriptReference/).
+
+## See Also
+
+- [SceneFieldPropertyDrawer](https://github.com/miclede/Strangeman.Utils/wiki/SceneFieldPropertyDrawer) - uses a property drawer.
+- [Unity Scene Management](https://docs.unity3d.com/Manual/SceneManagement.html) - Overview of scene management in Unity.
+- [SerializeField Attribute](https://docs.unity3d.com/ScriptReference/SerializeField.html) - Controls the serialization of private fields in Unity.
