@@ -37,6 +37,15 @@ namespace Strangeman.Utils.Service
 
 The `GlobalMonoService<T>` class is used to manage global services within a Unity project. Derived classes should represent specific services and will automatically handle their registration with the global `ServiceLocator` when they are awakened. The `LocateAndRegister` method should be used to ensure the service is either located or created and registered as needed.
 
+```csharp
+namespace AudioHelper.Core
+{
+    [DefaultExecutionOrder(-1)]
+    public class AudioManager : GlobalMonoService<AudioManager>
+    { ... }
+}
+```
+
 ## See Also
 
 - [ServiceLocator](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator) - Overview of the `ServiceLocator` class.
