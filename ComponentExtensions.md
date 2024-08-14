@@ -68,6 +68,71 @@ The `ComponentExtensions` class provides a set of extension methods for `Compone
 - **Returns:** `bool` - True if the component exists on the GameObject or its parents; otherwise, false.
 - **Usage Note:** Use this method to determine if a component is present on a GameObject or anywhere in its parent hierarchy.
 
+## Usage Example
+
+```csharp
+using UnityEngine;
+using Strangeman.Utils.Extensions;
+
+public class ExampleUsage : MonoBehaviour
+{
+    private void Start()
+    {
+        // Example of IsNull
+        Rigidbody rb = GetComponent<Rigidbody>();
+        if (rb.IsNull())
+        {
+            Debug.Log("Rigidbody component is null.");
+        }
+
+        // Example of OrNull
+        Transform transform = GetComponent<Transform>().OrNull();
+        if (transform != null)
+        {
+            Debug.Log("Transform component is not null.");
+        }
+
+        // Example of GetOrNull
+        Collider collider = null;
+        collider = collider.GetOrNull(gameObject);
+        if (collider != null)
+        {
+            Debug.Log("Collider component retrieved or initialized.");
+        }
+
+        // Example of Get
+        Renderer renderer;
+        if (GetComponent<Renderer>().Get(gameObject, out renderer))
+        {
+            Debug.Log("Renderer component retrieved.");
+        }
+
+        // Example of GetInParent
+        Camera camera;
+        if (GetComponent<Camera>().GetInParent(gameObject, out camera))
+        {
+            Debug.Log("Camera component found in parent.");
+        }
+
+        // Example of GetOrAdd
+        Light light;
+        if (GetComponent<Light>().GetOrAdd(gameObject, out light))
+        {
+            Debug.Log("Light component added or retrieved.");
+        }
+
+        // Example of HasComponentInParent
+        if (gameObject.HasComponentInParent<Collider>())
+        {
+            Debug.Log("Collider component exists in parent hierarchy.");
+        }
+    }
+}
+
+In this example, various extension methods from ComponentExtensions are used to perform common component operations, including checking for null, retrieving or adding components, and ensuring component presence in parent objects.
+
+```
+
 ## See Also
 
 - [Unity Components](https://docs.unity3d.com/Manual/script-Components.html) - Overview of components in Unity.
