@@ -69,10 +69,11 @@ namespace Strangeman.Utils.Service
 
 ## Usage
 
-The `ServiceManager` class is used for managing services throughout an application, supporting both synchronous and thread-safe operations. It is useful for scenarios where services need to be registered, retrieved, or unregistered dynamically.
+The `ServiceManager` class is used for managing services throughout an application, supporting both synchronous and thread-safe operations. It is useful for scenarios where services need to be registered, retrieved, or unregistered dynamically; used in the ServiceLocator.
 
 ## See Also
 
+- [ServiceLocator](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator) - Used by Service Locator to wrap registration.
 - [Dictionary<TKey, TValue>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2) - Overview of the Dictionary class used for storing services.
 - [Thread-Safe Collections](https://docs.microsoft.com/en-us/dotnet/standard/collections/thread-safe) - General information on thread-safe operations.
 
