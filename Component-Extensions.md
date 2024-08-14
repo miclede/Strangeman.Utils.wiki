@@ -2,6 +2,15 @@
 
 The `ComponentExtensions` class provides a set of extension methods for `Component` types in Unity, facilitating common operations such as checking for null values, retrieving or adding components, and ensuring component presence in parent objects.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils.Extensions
+{
+    public static class ComponentExtensions
+    { ... }
+}
+```
+
 ## Functionality
 
 ### IsNull<T>
