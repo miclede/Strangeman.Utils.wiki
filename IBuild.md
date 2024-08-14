@@ -2,6 +2,15 @@
 
 The `IBuild<B>` interface defines the contract for building instances of type `B`. It provides methods for registering values, retrieving values, and constructing the final object, allowing for a fluent and flexible building process.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils.Builder
+{
+    public interface IBuild<B>
+    { ... }
+}
+```
+
 ## Functionality
 
 ### With<T>
