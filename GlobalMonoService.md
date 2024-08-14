@@ -2,6 +2,16 @@
 
 The `GlobalMonoService<T>` class is a base class for MonoBehaviour-based global services that automatically register with the `ServiceLocator` upon awakening. It provides mechanisms to locate or create a service instance and ensure it is properly registered.
 
+## Class Definition
+
+```csharp
+namespace Strangeman.Utils.Service
+{
+    public abstract class GlobalMonoService<T> : MonoBehaviour where T : Component
+    { ... }
+}
+```
+
 ## Type Parameters
 
 - **T**: The type of MonoBehaviour component that represents the service.
@@ -29,6 +39,6 @@ The `GlobalMonoService<T>` class is used to manage global services within a Unit
 
 ## See Also
 
-- [ServiceLocator](https://docs.example.com/ServiceLocator) - Overview of the `ServiceLocator` class.
+- [ServiceLocator](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator) - Overview of the `ServiceLocator` class.
 - [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) - Base class for all scripts in Unity.
 
