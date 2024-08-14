@@ -8,8 +8,6 @@ Welcome to the Strangeman Utils package wiki! This package provides a collection
 * [Contributing](#contributing)
 * [License](#license)
 
-
-
 ## Overview
 
 Strangeman Utils is a comprehensive utility package for Unity developers. It includes a range of attributes, extension methods, design patterns, and more to facilitate efficient development and improve code quality. This package is also a required dependency of the Strangeman Helper packages.
