@@ -2,6 +2,16 @@
 
 The SceneField class simplifies referencing and managing scene objects directly within the Unity Inspector. It eliminates the need for string-based scene object references, which Unity typically enforces, and provides a more robust way to manage these references. The implicit operator allows for the SceneField itself to be used as a argument for `SceneManager.LoadSceneAsync()` or other similar string related scene operations.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils
+{
+    [System.Serializable]
+    public class SceneField
+    { ... }
+}
+```
+
 ## Fields
 
 - **`_sceneAsset`** (`Object`): A private reference to the scene asset, used only in the Unity Editor.
