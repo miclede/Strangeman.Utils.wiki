@@ -128,10 +128,8 @@ public class ExampleUsage : MonoBehaviour
         }
     }
 }
-
-In this example, various extension methods from ComponentExtensions are used to perform common component operations, including checking for null, retrieving or adding components, and ensuring component presence in parent objects.
-
 ```
+In this example, various extension methods from ComponentExtensions are used to perform common component operations, including checking for null, retrieving or adding components, and ensuring component presence in parent objects.
 
 ## See Also
 
