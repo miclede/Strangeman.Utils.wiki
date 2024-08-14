@@ -39,6 +39,6 @@ The `ServiceLocatorGlobalBootstrapper` class is used to ensure that a `ServiceLo
 
 ## See Also
 
-- [ServiceLocator](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator - Overview of the `ServiceLocator` class.
+- [ServiceLocator](https://github.com/miclede/Strangeman.Utils/wiki/ServiceLocator) - Overview of the `ServiceLocator` class.
 - [Bootstrapper<T>](https://github.com/miclede/Strangeman.Utils/wiki/Bootstrapper) - Base class for bootstrapping components.
 
