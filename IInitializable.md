@@ -2,6 +2,15 @@
 
 The `IInitializable` interface defines a contract for objects that require bootstrapping or initialization functionality. Implementing this interface ensures that classes have a standardized method for initializing or configuring themselves.
 
+## Class Definition
+```csharp
+namespace Strangeman.Utils
+{
+    public interface IInitializable
+    { ... }
+}
+```
+
 ## Functionality
 
 ### Initialize
