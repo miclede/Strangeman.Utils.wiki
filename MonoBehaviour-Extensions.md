@@ -76,7 +76,7 @@ namespace Strangeman.Utils.Extensions
   - `targetPosition` (Vector3): The target position to face.
 - **Usage Note:** Use this method to rotate the `GameObject` to face a specified position in 2D space.
 
-## Usage Example
+## Usage
 ```csharp
 using UnityEngine;
 using Strangeman.Utils.Extensions;
