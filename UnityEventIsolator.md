@@ -2,8 +2,15 @@
 
 The `UnityEventIsolator` struct encapsulates a UnityEvent and an associated integer invoker. This struct allows for isolating a UnityEvent along with a specific integer identifier, which can be useful for managing events and their associated invokers independently.
 
-## Namespace
-`Strangeman.Utils`
+## Class Definition
+
+```csharp
+namespace Strangeman.Utils
+{
+    public struct UnityEventIsolator
+    { ... }
+}
+```
 
 ## Fields
 
