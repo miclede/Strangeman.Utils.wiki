@@ -28,7 +28,7 @@ Provides access to the integer invoker associated with the `UnityEvent`.
 - **Access:** Read-only property
 - **Description:** An integer value associated with the `UnityEvent`, used for identification or other purposes.
 
-## Usage Example
+## Usage
 
 To use the `UnityEventIsolator`, you would typically:
 1. **Access the UnityEvent**: Retrieve the `UnityEvent` instance from the `uEvent` property and add listeners or invoke it as needed.
