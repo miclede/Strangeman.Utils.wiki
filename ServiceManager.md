@@ -2,6 +2,16 @@
 
 The `ServiceManager` class manages the registration and retrieval of services using a dictionary-based storage system. It supports thread-safe operations and event notifications for service registration and unregistration.
 
+## Class Definition
+
+```csharp
+namespace Strangeman.Utils.Service
+{
+    public class ServiceManager
+    { ... }
+}
+```
+
 ## Functionality
 
 ### Fields
