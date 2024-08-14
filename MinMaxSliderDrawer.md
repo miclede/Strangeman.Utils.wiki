@@ -1,7 +1,5 @@
 ## MinMaxSliderDrawer Class
 
-### Overview
-
 The `MinMaxSliderDrawer` class is a custom property drawer for `MinMaxSliderAttribute`. It provides a specialized Inspector UI that includes a slider with fields for minimum and maximum values, enhancing the user experience in Unity's Inspector.
 
 ## Class Definition
