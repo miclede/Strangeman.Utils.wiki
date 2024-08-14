@@ -57,5 +57,5 @@ public class Example
 
 ```
 ## Additional Information
-  * Subsystem Registration: [Unity's runtime initialization](https://docs.unity3d.com/ScriptReference/RuntimeInitializeOnLoadMethodAttribute.html) to ensure fields are cleared at the appropriate time, inside of editor and builds.
+  * Subsystem Registration: [Unity's runtime initialization](https://docs.unity3d.com/ScriptReference/RuntimeInitializeOnLoadMethodAttribute.html) to ensure fields are cleared at the appropriate time, inside of the editor.
   * Reflection in C#: [Microsoft](https://learn.microsoft.com/en-us/dotnet/api/system.reflection?view=net-8.0)
