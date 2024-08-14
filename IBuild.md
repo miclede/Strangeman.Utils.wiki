@@ -38,6 +38,6 @@ To use the `IBuild<B>` interface, implement it in a builder class that construct
 
 ## See Also
 
-- [Builder Util]()
+- [Builder Util](https://github.com/miclede/Strangeman.Utils/wiki/Builder) - Reflective Builder utility.
 - [Builder Pattern](https://en.wikipedia.org/wiki/Builder_pattern) - Overview of the Builder design pattern.
 - [Fluent Interface](https://en.wikipedia.org/wiki/Fluent_interface) - Explanation of the fluent interface pattern.
