@@ -48,5 +48,5 @@ In this example, the MyService class implements the IInitializable interface and
 
 ## See Also
 
-- [Bootstrapper<T> Documentation](#)  <!-- Link to the Bootstrapper<T> documentation if available -->
+- [Bootstrapper<T> Documentation](https://github.com/miclede/Strangeman.Utils/wiki/Bootstrapper)
 - [MonoBehaviour Documentation](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)
