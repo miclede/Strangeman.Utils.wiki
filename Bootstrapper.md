@@ -28,7 +28,7 @@ The `Bootstrapper<T>` class is an abstract base class designed to manage the ini
 - **Access Modifier:** `protected`
 - **Return Type:** `void`
 
-## Usage
+## Usage Example
 
 To use the `Bootstrapper<T>`, create a derived class that specifies the type of component to bootstrap and implements the `Bootstrap` method to define the specific initialization logic.
 
